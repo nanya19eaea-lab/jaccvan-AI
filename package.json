@@ -1,0 +1,10 @@
+{
+  "name":"jaccvann-ai-neon-vercel",
+  "version":"3.0.0",
+  "private":true,
+  "type":"module",
+  "dependencies":{
+    "@neondatabase/serverless":"^1.0.2",
+    "openai":"^5.0.0"
+  }
+}
